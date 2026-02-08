@@ -1,0 +1,1168 @@
+{
+  "questions": [
+    {
+      "id": "sm_001",
+      "category": "social_media",
+      "text": "كم ساعة تقضي يومياً في تصفح منصات التواصل الاجتماعي؟",
+      "type": "multiple_choice",
+      "description": "يشمل فيسبوك، تويتر، إنستغرام، تيك توك، سناب شات، وغيرها",
+      "options": [
+        {"text": "أقل من ساعة", "score": 1, "weight": 1.0},
+        {"text": "1-2 ساعة", "score": 2, "weight": 1.1},
+        {"text": "3-4 ساعات", "score": 3, "weight": 1.2},
+        {"text": "أكثر من 5 ساعات", "score": 4, "weight": 1.3}
+      ]
+    },
+    {
+      "id": "sm_002",
+      "category": "social_media",
+      "text": "هل تتفقد هاتفك فور استيقاظك من النوم؟",
+      "type": "multiple_choice",
+      "description": "قبل النهوض من السرير أو خلال أول 15 دقيقة بعد الاستيقاظ",
+      "options": [
+        {"text": "نادراً", "score": 1, "weight": 1.0},
+        {"text": "أحياناً", "score": 2, "weight": 1.1},
+        {"text": "غالباً", "score": 3, "weight": 1.2},
+        {"text": "دائماً", "score": 4, "weight": 1.3}
+      ]
+    },
+    {
+      "id": "sm_003",
+      "category": "social_media",
+      "text": "كم مرة تلتقط صور الطعام أو المناسبات لمشاركتها على وسائل التواصل؟",
+      "type": "multiple_choice",
+      "description": "التصوير بغرض النشر وليس الاحتفاظ الشخصي فقط",
+      "options": [
+        {"text": "أبداً", "score": 1, "weight": 0.9},
+        {"text": "نادراً", "score": 2, "weight": 1.0},
+        {"text": "أحياناً", "score": 3, "weight": 1.1},
+        {"text": "غالباً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "sm_004",
+      "category": "social_media",
+      "text": "هل تشعر بالقلق إذا لم تتفعل إشعارات هاتفك لفترة؟",
+      "type": "multiple_choice",
+      "description": "القلق من فقدان شيء مهم أو الشعور بالعزلة",
+      "options": [
+        {"text": "أبداً", "score": 1, "weight": 1.0},
+        {"text": "نادراً", "score": 2, "weight": 1.1},
+        {"text": "أحياناً", "score": 3, "weight": 1.2},
+        {"text": "غالباً", "score": 4, "weight": 1.3}
+      ]
+    },
+    {
+      "id": "sm_005",
+      "category": "social_media",
+      "text": "هل تقارن نفسك بالآخرين عبر منصات التواصل الاجتماعي؟",
+      "type": "multiple_choice",
+      "description": "مقارنة الإنجازات، المظهر، السفر، العلاقات، إلخ",
+      "options": [
+        {"text": "أبداً", "score": 1, "weight": 1.0},
+        {"text": "نادراً", "score": 2, "weight": 1.1},
+        {"text": "أحياناً", "score": 3, "weight": 1.2},
+        {"text": "غالباً", "score": 4, "weight": 1.3}
+      ]
+    },
+    {
+      "id": "sm_006",
+      "category": "social_media",
+      "text": "كم عدد المرات التي تتفقد فيها وسائل التواصل يومياً؟",
+      "type": "multiple_choice",
+      "description": "مجموع مرات فتح التطبيقات بغرض التصفح",
+      "options": [
+        {"text": "أقل من 5 مرات", "score": 1, "weight": 0.9},
+        {"text": "5-10 مرات", "score": 2, "weight": 1.0},
+        {"text": "11-20 مرة", "score": 3, "weight": 1.1},
+        {"text": "أكثر من 20 مرة", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "sm_007",
+      "category": "social_media",
+      "text": "هل تستخدم وسائل التواصل أثناء التجمعات العائلية أو مع الأصدقاء؟",
+      "type": "multiple_choice",
+      "description": "التصفح أثناء التواجد مع أشخاص حقيقيين",
+      "options": [
+        {"text": "أبداً", "score": 1, "weight": 0.9},
+        {"text": "نادراً", "score": 2, "weight": 1.0},
+        {"text": "أحياناً", "score": 3, "weight": 1.1},
+        {"text": "غالباً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "sm_008",
+      "category": "social_media",
+      "text": "هل تشعر أن الوقت يضيع دون أن تشعر عند تصفح وسائل التواصل؟",
+      "type": "multiple_choice",
+      "description": "فقدان الإحساس بالوقت أثناء التصفح",
+      "options": [
+        {"text": "نادراً", "score": 1, "weight": 1.0},
+        {"text": "أحياناً", "score": 2, "weight": 1.1},
+        {"text": "غالباً", "score": 3, "weight": 1.2},
+        {"text": "دائماً", "score": 4, "weight": 1.3}
+      ]
+    },
+    {
+      "id": "sm_009",
+      "category": "social_media",
+      "text": "هل تشعر بالإحباط أو الحزن بعد قضاء وقت طويل على وسائل التواصل؟",
+      "type": "multiple_choice",
+      "description": "التأثير العاطفي بعد الجلسات الطويلة",
+      "options": [
+        {"text": "أبداً", "score": 1, "weight": 1.0},
+        {"text": "نادراً", "score": 2, "weight": 1.1},
+        {"text": "أحياناً", "score": 3, "weight": 1.2},
+        {"text": "غالباً", "score": 4, "weight": 1.3}
+      ]
+    },
+    {
+      "id": "sm_010",
+      "category": "social_media",
+      "text": "هل تتابع حسابات تشعر أنها تسبب لك توتراً أو قلقاً؟",
+      "type": "multiple_choice",
+      "description": "المحتوى السلبي أو التنافسي الذي يؤثر على نفسيتك",
+      "options": [
+        {"text": "لا أتابع مثل هذه الحسابات", "score": 1, "weight": 0.9},
+        {"text": "قليل جداً", "score": 2, "weight": 1.0},
+        {"text": "بعضها", "score": 3, "weight": 1.1},
+        {"text": "الكثير منها", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "sm_011",
+      "category": "social_media",
+      "text": "هل تحاول تقليل وقتك على وسائل التواصل لكنك تفشل؟",
+      "type": "multiple_choice",
+      "description": "محاولات فاشلة للحد من الاستخدام",
+      "options": [
+        {"text": "لا أحاول تقليله", "score": 1, "weight": 0.9},
+        {"text": "نجحت في تقليله", "score": 1, "weight": 0.8},
+        {"text": "أحاول لكن أحياناً أفشل", "score": 3, "weight": 1.1},
+        {"text": "أحاول باستمرار وأفشل", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "sm_012",
+      "category": "social_media",
+      "text": "هل تشعر أن هويتك مرتبطة بشدة بحساباتك على وسائل التواصل؟",
+      "type": "multiple_choice",
+      "description": "مدى ارتباط مفهوم الذات بالوجود الرقمي",
+      "options": [
+        {"text": "لا على الإطلاق", "score": 1, "weight": 0.9},
+        {"text": "قليلاً", "score": 2, "weight": 1.0},
+        {"text": "بشكل معتدل", "score": 3, "weight": 1.1},
+        {"text": "بشكل كبير", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "sm_013",
+      "category": "social_media",
+      "text": "هل تستخدم وسائل التواصل للهروب من المشاعر أو المواقف غير المريحة؟",
+      "type": "multiple_choice",
+      "description": "استخدام المنصات كآلية تجنب",
+      "options": [
+        {"text": "أبداً", "score": 1, "weight": 0.9},
+        {"text": "نادراً", "score": 2, "weight": 1.0},
+        {"text": "أحياناً", "score": 3, "weight": 1.1},
+        {"text": "غالباً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "sm_014",
+      "category": "social_media",
+      "text": "كم عدد المنصات الاجتماعية التي تستخدمها بشكل نشط؟",
+      "type": "multiple_choice",
+      "description": "تطبيقات تستخدمها أسبوعياً على الأقل",
+      "options": [
+        {"text": "1-2 منصة", "score": 1, "weight": 0.9},
+        {"text": "3-4 منصات", "score": 2, "weight": 1.0},
+        {"text": "5-6 منصات", "score": 3, "weight": 1.1},
+        {"text": "أكثر من 6 منصات", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "sm_015",
+      "category": "social_media",
+      "text": "هل تتفاعل مع المحتوى (إعجاب، تعليق، مشاركة) أكثر مما تستهلكه فقط؟",
+      "type": "multiple_choice",
+      "description": "النسبة بين التفاعل والاستهلاك السلبي",
+      "options": [
+        {"text": "أتفاعل كثيراً", "score": 1, "weight": 0.8},
+        {"text": "أتفاعل أحياناً", "score": 2, "weight": 1.0},
+        {"text": "أتفاعل نادراً", "score": 3, "weight": 1.1},
+        {"text": "لا أتفاعل أبداً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "fc_001",
+      "category": "focus",
+      "text": "كم مرة تفقد تركيزك أثناء العمل أو الدراسة بسبب هاتفك؟",
+      "type": "multiple_choice",
+      "description": "التشتت بسبب الإشعارات أو الرغبة في التصفح",
+      "options": [
+        {"text": "نادراً", "score": 1, "weight": 1.1},
+        {"text": "مرة أو مرتين يومياً", "score": 2, "weight": 1.2},
+        {"text": "عدة مرات يومياً", "score": 3, "weight": 1.3},
+        {"text": "باستمرار", "score": 4, "weight": 1.4}
+      ]
+    },
+    {
+      "id": "fc_002",
+      "category": "focus",
+      "text": "هل تجد صعوبة في إنهاء كتاب أو مقال طويل دون تشتيت؟",
+      "type": "multiple_choice",
+      "description": "القراءة المتعمقة لمحتوى طويل",
+      "options": [
+        {"text": "لا", "score": 1, "weight": 1.0},
+        {"text": "أحياناً", "score": 2, "weight": 1.1},
+        {"text": "غالباً", "score": 3, "weight": 1.2},
+        {"text": "دائماً", "score": 4, "weight": 1.3}
+      ]
+    },
+    {
+      "id": "fc_003",
+      "category": "focus",
+      "text": "هل تشعر أن فترة انتباهك أصبحت أقصر مما كانت عليه قبل سنوات؟",
+      "type": "multiple_choice",
+      "description": "مقارنة بقدرتك على التركيز في الماضي",
+      "options": [
+        {"text": "لا ألاحظ فرقاً", "score": 1, "weight": 1.0},
+        {"text": "قليلاً", "score": 2, "weight": 1.1},
+        {"text": "نعم، بشكل ملحوظ", "score": 3, "weight": 1.2},
+        {"text": "نعم، بشكل كبير", "score": 4, "weight": 1.3}
+      ]
+    },
+    {
+      "id": "fc_004",
+      "category": "focus",
+      "text": "هل تستطيع الجلوس لمدة ساعة كاملة دون تفقد هاتفك؟",
+      "type": "multiple_choice",
+      "description": "في أي نشاط يتطلب تركيزاً",
+      "options": [
+        {"text": "نعم، بسهولة", "score": 1, "weight": 0.9},
+        {"text": "أحياناً", "score": 2, "weight": 1.0},
+        {"text": "نادراً", "score": 3, "weight": 1.1},
+        {"text": "لا أستطيع", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "fc_005",
+      "category": "focus",
+      "text": "هل تفعل أكثر من شيء رقمي في نفس الوقت (multitasking)؟",
+      "type": "multiple_choice",
+      "description": "مثل: مشاهدة فيديو + التمرير على هاتف، أو العمل + الدردشة",
+      "options": [
+        {"text": "نادراً", "score": 1, "weight": 0.9},
+        {"text": "أحياناً", "score": 2, "weight": 1.0},
+        {"text": "غالباً", "score": 3, "weight": 1.1},
+        {"text": "دائماً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "fc_006",
+      "category": "focus",
+      "text": "هل تشعر أن جودة عملك تتأثر بسبب التشتت الرقمي؟",
+      "type": "multiple_choice",
+      "description": "التأثير على الإنتاجية والإبداع",
+      "options": [
+        {"text": "لا يتأثر", "score": 1, "weight": 0.9},
+        {"text": "يتأثر قليلاً", "score": 2, "weight": 1.0},
+        {"text": "يتأثر بشكل ملحوظ", "score": 3, "weight": 1.1},
+        {"text": "يتأثر بشدة", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "fc_007",
+      "category": "focus",
+      "text": "هل تنسى ما كنت تفعله بسبب انقطاع رقمي؟",
+      "type": "multiple_choice",
+      "description": "فقدان التسلسل الفكري بعد مقاطعة رقمية",
+      "options": [
+        {"text": "نادراً", "score": 1, "weight": 1.0},
+        {"text": "أحياناً", "score": 2, "weight": 1.1},
+        {"text": "غالباً", "score": 3, "weight": 1.2},
+        {"text": "دائماً", "score": 4, "weight": 1.3}
+      ]
+    },
+    {
+      "id": "fc_008",
+      "category": "focus",
+      "text": "هل تشعر أن عقلك يعمل بسرعة كبيرة ويتقلب بين الأفكار؟",
+      "type": "multiple_choice",
+      "description": "نمط التفكير المتسارع المشابه لتصفح الإنترنت",
+      "options": [
+        {"text": "نادراً", "score": 1, "weight": 0.9},
+        {"text": "أحياناً", "score": 2, "weight": 1.0},
+        {"text": "غالباً", "score": 3, "weight": 1.1},
+        {"text": "دائماً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "fc_009",
+      "category": "focus",
+      "text": "هل تجد صعوبة في الاستماع لمحادثة طويلة دون تشتيت؟",
+      "type": "multiple_choice",
+      "description": "في اجتماعات أو محادثات شخصية",
+      "options": [
+        {"text": "لا", "score": 1, "weight": 0.9},
+        {"text": "أحياناً", "score": 2, "weight": 1.0},
+        {"text": "غالباً", "score": 3, "weight": 1.1},
+        {"text": "دائماً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "fc_010",
+      "category": "focus",
+      "text": "هل تمارس تمارين لتحسين التركيز (تأمل، قراءة عميقة، إلخ)؟",
+      "type": "multiple_choice",
+      "description": "أنشطة متعمدة لتحسين الانتباه",
+      "options": [
+        {"text": "نعم، بانتظام", "score": 1, "weight": 0.8},
+        {"text": "أحياناً", "score": 2, "weight": 0.9},
+        {"text": "نادراً", "score": 3, "weight": 1.0},
+        {"text": "لا", "score": 4, "weight": 1.1}
+      ]
+    },
+    {
+      "id": "fc_011",
+      "category": "focus",
+      "text": "هل تشعر أن تفكيرك أصبح سطحيًا بسبب استهلاك المحتوى القصير؟",
+      "type": "multiple_choice",
+      "description": "تأثير المحتوى السريع على عمق التفكير",
+      "options": [
+        {"text": "لا أشعر بذلك", "score": 1, "weight": 0.9},
+        {"text": "قليلاً", "score": 2, "weight": 1.0},
+        {"text": "بشكل ملحوظ", "score": 3, "weight": 1.1},
+        {"text": "بشكل كبير", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "fc_012",
+      "category": "focus",
+      "text": "هل تفضل القفز بين مقاطع الفيديو القصيرة بدلاً من مشاهدة فيلم كامل؟",
+      "type": "multiple_choice",
+      "description": "نمط استهلاك المحتوى المتقطع",
+      "options": [
+        {"text": "أفضل المحتوى الطويل", "score": 1, "weight": 0.9},
+        {"text": "كلاهما", "score": 2, "weight": 1.0},
+        {"text": "أفضل القصير غالباً", "score": 3, "weight": 1.1},
+        {"text": "القصير فقط", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "sl_001",
+      "category": "sleep",
+      "text": "هل تستخدم هاتفك قبل النوم مباشرة؟",
+      "type": "multiple_choice",
+      "description": "في السرير وقبل إطفاء الأنوار",
+      "options": [
+        {"text": "أبداً", "score": 1, "weight": 1.0},
+        {"text": "نادراً", "score": 2, "weight": 1.1},
+        {"text": "أحياناً", "score": 3, "weight": 1.2},
+        {"text": "دائماً", "score": 4, "weight": 1.3}
+      ]
+    },
+    {
+      "id": "sl_002",
+      "category": "sleep",
+      "text": "هل تشعر بالتعب والإرهاق عند الاستيقاظ حتى بعد نوم كافٍ؟",
+      "type": "multiple_choice",
+      "description": "الشعور بعدم الراحة صباحاً",
+      "options": [
+        {"text": "نادراً", "score": 1, "weight": 1.0},
+        {"text": "أحياناً", "score": 2, "weight": 1.1},
+        {"text": "غالباً", "score": 3, "weight": 1.2},
+        {"text": "دائماً", "score": 4, "weight": 1.3}
+      ]
+    },
+    {
+      "id": "sl_003",
+      "category": "sleep",
+      "text": "هل تستيقظ أثناء الليل لتتفقد هاتفك؟",
+      "type": "multiple_choice",
+      "description": "الاستيقاظ المتعمد أو العفوي للتصفح",
+      "options": [
+        {"text": "أبداً", "score": 1, "weight": 1.0},
+        {"text": "نادراً", "score": 2, "weight": 1.1},
+        {"text": "أحياناً", "score": 3, "weight": 1.2},
+        {"text": "غالباً", "score": 4, "weight": 1.3}
+      ]
+    },
+    {
+      "id": "sl_004",
+      "category": "sleep",
+      "text": "هل تضع هاتفك في غرفة النوم أثناء النوم؟",
+      "type": "multiple_choice",
+      "description": "على المنضدة أو تحت الوسادة",
+      "options": [
+        {"text": "لا، خارج الغرفة", "score": 1, "weight": 0.9},
+        {"text": "في الغرفة لكن بعيداً", "score": 2, "weight": 1.0},
+        {"text": "على المنضدة بجانبي", "score": 3, "weight": 1.1},
+        {"text": "تحت وسادتي أو بجانبي مباشرة", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "sl_005",
+      "category": "sleep",
+      "text": "هل تشعر أن جودة نومك تدهورت مع زيادة استخدام الأجهزة؟",
+      "type": "multiple_choice",
+      "description": "العلاقة الملحوظة بين النوم والتكنولوجيا",
+      "options": [
+        {"text": "لا ألاحظ تأثيراً", "score": 1, "weight": 0.9},
+        {"text": "تأثير طفيف", "score": 2, "weight": 1.0},
+        {"text": "تأثير ملحوظ", "score": 3, "weight": 1.1},
+        {"text": "تأثير كبير", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "sl_006",
+      "category": "sleep",
+      "text": "هل تستخدم تطبيقات أو أجهزة تتبع النوم؟",
+      "type": "multiple_choice",
+      "description": "مراقبة النوم رقمياً",
+      "options": [
+        {"text": "لا أستخدم", "score": 1, "weight": 0.9},
+        {"text": "جربتها سابقاً", "score": 2, "weight": 1.0},
+        {"text": "أستخدمها أحياناً", "score": 3, "weight": 1.1},
+        {"text": "أستخدمها بانتظام", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "sl_007",
+      "category": "sleep",
+      "text": "هل تعاني من الكوابيس أو الأحلام المتعلقة بالمحتوى الرقمي؟",
+      "type": "multiple_choice",
+      "description": "أحلام عن وسائل التواصل أو الألعاب أو المحتوى الرقمي",
+      "options": [
+        {"text": "أبداً", "score": 1, "weight": 0.9},
+        {"text": "نادراً", "score": 2, "weight": 1.0},
+        {"text": "أحياناً", "score": 3, "weight": 1.1},
+        {"text": "غالباً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "sl_008",
+      "category": "sleep",
+      "text": "هل تشعر أن عقلك لا يتوقف عن التفكير في المحتوى الرقمي حتى عند النوم؟",
+      "type": "multiple_choice",
+      "description": "التفكير المستمر في ما شاهده أو قرأه",
+      "options": [
+        {"text": "نادراً", "score": 1, "weight": 1.0},
+        {"text": "أحياناً", "score": 2, "weight": 1.1},
+        {"text": "غالباً", "score": 3, "weight": 1.2},
+        {"text": "دائماً", "score": 4, "weight": 1.3}
+      ]
+    },
+    {
+      "id": "sl_009",
+      "category": "sleep",
+      "text": "هل تحاول تطبيق قواعد النوم الصحي المرتبطة بالتكنولوجيا؟",
+      "type": "multiple_choice",
+      "description": "مثل: وضع الطائرة، إبعاد الهاتف، إلخ",
+      "options": [
+        {"text": "نعم، بانتظام", "score": 1, "weight": 0.8},
+        {"text": "أحياناً", "score": 2, "weight": 0.9},
+        {"text": "نادراً", "score": 3, "weight": 1.0},
+        {"text": "لا", "score": 4, "weight": 1.1}
+      ]
+    },
+    {
+      "id": "sl_010",
+      "category": "sleep",
+      "text": "هل تؤثر شاشات الأجهزة على قدرتك على النوم بسرعة؟",
+      "type": "multiple_choice",
+      "description": "صعوبة الدخول في النوم بعد استخدام الشاشات",
+      "options": [
+        {"text": "لا تأثير", "score": 1, "weight": 0.9},
+        {"text": "تأثير طفيف", "score": 2, "weight": 1.0},
+        {"text": "تأثير ملحوظ", "score": 3, "weight": 1.1},
+        {"text": "تأثير كبير", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "ln_001",
+      "category": "learning",
+      "text": "هل تخصص وقتاً منتظماً للتعلم أو القراءة خارج نطاق العمل؟",
+      "type": "multiple_choice",
+      "description": "التعلم الذاتي الاختياري",
+      "options": [
+        {"text": "يومياً", "score": 1, "weight": 0.9},
+        {"text": "أسبوعياً", "score": 2, "weight": 1.0},
+        {"text": "شهرياً", "score": 3, "weight": 1.1},
+        {"text": "نادراً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "ln_002",
+      "category": "learning",
+      "text": "هل تفضل المحتوى القصير (مقاطع فيديو قصيرة) على المحتوى الطويل (كتب، دورات)؟",
+      "type": "multiple_choice",
+      "description": "نمط التعلم المفضل",
+      "options": [
+        {"text": "أفضل المحتوى الطويل", "score": 1, "weight": 0.9},
+        {"text": "مزيج من الاثنين", "score": 2, "weight": 1.0},
+        {"text": "أفضل المحتوى القصير", "score": 3, "weight": 1.1},
+        {"text": "المحتوى القصير فقط", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "ln_003",
+      "category": "learning",
+      "text": "هل تتابع دورات أو محتوى تعليمي عبر الإنترنت؟",
+      "type": "multiple_choice",
+      "description": "الاستفادة من المنصات التعليمية",
+      "options": [
+        {"text": "نعم، بانتظام", "score": 1, "weight": 0.9},
+        {"text": "أحياناً", "score": 2, "weight": 1.0},
+        {"text": "نادراً", "score": 3, "weight": 1.1},
+        {"text": "لا", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "ln_004",
+      "category": "learning",
+      "text": "هل تطبق ما تتعلمه في مشاريع عملية؟",
+      "type": "multiple_choice",
+      "description": "التحول من المعرفة إلى التطبيق",
+      "options": [
+        {"text": "نعم، غالباً", "score": 1, "weight": 0.8},
+        {"text": "أحياناً", "score": 2, "weight": 0.9},
+        {"text": "نادراً", "score": 3, "weight": 1.0},
+        {"text": "لا", "score": 4, "weight": 1.1}
+      ]
+    },
+    {
+      "id": "ln_005",
+      "category": "learning",
+      "text": "هل تشعر أن المحتوى التعليمي الرقمي يحل محل الكتب الورقية؟",
+      "type": "multiple_choice",
+      "description": "التفضيل بين الوسائط التعليمية",
+      "options": [
+        {"text": "لا أزال أفضل الكتب", "score": 1, "weight": 0.9},
+        {"text": "أستخدم كليهما", "score": 2, "weight": 1.0},
+        {"text": "أفضل الرقمي غالباً", "score": 3, "weight": 1.1},
+        {"text": "الرقمي فقط", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "ln_006",
+      "category": "learning",
+      "text": "هل تقرأ مقالات طويلة أم تكتفي بالعناوين والملخصات؟",
+      "type": "multiple_choice",
+      "description": "عمق القراءة والمتابعة",
+      "options": [
+        {"text": "أقرأ كامل المقالات", "score": 1, "weight": 0.9},
+        {"text": "أقرأ معظمها", "score": 2, "weight": 1.0},
+        {"text": "أقرأ الملخصات فقط", "score": 3, "weight": 1.1},
+        {"text": "أكتفي بالعناوين", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "ln_007",
+      "category": "learning",
+      "text": "هل تشتري كتباً أو مواد تعليمية بشكل منتظم؟",
+      "type": "multiple_choice",
+      "description": "الاستثمار في التعلم",
+      "options": [
+        {"text": "نعم، شهرياً", "score": 1, "weight": 0.9},
+        {"text": "نعم، كل بضعة أشهر", "score": 2, "weight": 1.0},
+        {"text": "نادراً", "score": 3, "weight": 1.1},
+        {"text": "لا", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "ln_008",
+      "category": "learning",
+      "text": "هل تشارك ما تتعلمه مع الآخرين؟",
+      "type": "multiple_choice",
+      "description": "التعليم كأداة للتعلم",
+      "options": [
+        {"text": "نعم، غالباً", "score": 1, "weight": 0.8},
+        {"text": "أحياناً", "score": 2, "weight": 0.9},
+        {"text": "نادراً", "score": 3, "weight": 1.0},
+        {"text": "لا", "score": 4, "weight": 1.1}
+      ]
+    },
+    {
+      "id": "ln_009",
+      "category": "learning",
+      "text": "هل تشعر أن الإنترنت يسهل التعلم أم يشتت عنه؟",
+      "type": "multiple_choice",
+      "description": "التأثير الإجمالي للإنترنت على التعلم",
+      "options": [
+        {"text": "يسهل التعلم بشدة", "score": 1, "weight": 0.8},
+        {"text": "يسهل مع بعض التشتت", "score": 2, "weight": 1.0},
+        {"text": "يشتت أكثر مما يساعد", "score": 3, "weight": 1.1},
+        {"text": "يشتت بشدة", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "ln_010",
+      "category": "learning",
+      "text": "هل تتعلم مهارات جديدة غير مرتبطة بعملك؟",
+      "type": "multiple_choice",
+      "description": "التعلم من أجل التطوير الشخصي",
+      "options": [
+        {"text": "نعم، بانتظام", "score": 1, "weight": 0.9},
+        {"text": "أحياناً", "score": 2, "weight": 1.0},
+        {"text": "نادراً", "score": 3, "weight": 1.1},
+        {"text": "لا", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "en_001",
+      "category": "entertainment",
+      "text": "كم ساعة تقضي يومياً في مشاهدة المحتوى الترفيهي (يوتيوب، نتفليكس، ألعاب)؟",
+      "type": "multiple_choice",
+      "description": "المحتوى غير التعليمي أو العملي",
+      "options": [
+        {"text": "أقل من ساعة", "score": 1, "weight": 0.9},
+        {"text": "1-2 ساعة", "score": 2, "weight": 1.0},
+        {"text": "3-4 ساعات", "score": 3, "weight": 1.1},
+        {"text": "أكثر من 5 ساعات", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "en_002",
+      "category": "entertainment",
+      "text": "هل تشاهد المحتوى أثناء تناول الطعام؟",
+      "type": "multiple_choice",
+      "description": "الوجبات مع الشاشات",
+      "options": [
+        {"text": "أبداً", "score": 1, "weight": 0.9},
+        {"text": "نادراً", "score": 2, "weight": 1.0},
+        {"text": "أحياناً", "score": 3, "weight": 1.1},
+        {"text": "دائماً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "en_003",
+      "category": "entertainment",
+      "text": "هل تستهلك محتوى ترفيهي ذا جودة عالية أم أي محتوى متاح؟",
+      "type": "multiple_choice",
+      "description": "الانتقائية في الترفيه",
+      "options": [
+        {"text": "أنتقي بعناية", "score": 1, "weight": 0.9},
+        {"text": "أغلب الأحيان أنتقي", "score": 2, "weight": 1.0},
+        {"text": "أي شيء متاح", "score": 3, "weight": 1.1},
+        {"text": "أتابع التوصيات العشوائية", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "en_004",
+      "category": "entertainment",
+      "text": "هل تلعب ألعاب الفيديو أو الألعاب الإلكترونية؟",
+      "type": "multiple_choice",
+      "description": "وتكرار ومدى اللعب",
+      "options": [
+        {"text": "لا ألعب", "score": 1, "weight": 0.9},
+        {"text": "نادراً", "score": 2, "weight": 1.0},
+        {"text": "أحياناً", "score": 3, "weight": 1.1},
+        {"text": "بشكل يومي", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "en_005",
+      "category": "entertainment",
+      "text": "هل تشعر أنك تستهلك محتوى ترفيهي أكثر مما تنتج؟",
+      "type": "multiple_choice",
+      "description": "النسبة بين الاستهلاك والإنتاج",
+      "options": [
+        {"text": "أنتج أكثر", "score": 1, "weight": 0.8},
+        {"text": "متوازن", "score": 2, "weight": 0.9},
+        {"text": "أستهلك أكثر", "score": 3, "weight": 1.0},
+        {"text": "أستهلك فقط", "score": 4, "weight": 1.1}
+      ]
+    },
+    {
+      "id": "en_006",
+      "category": "entertainment",
+      "text": "هل تستخدم الترفيه الرقمي للهروب من المشاعر السلبية؟",
+      "type": "multiple_choice",
+      "description": "الترفيه كآلية تجنب",
+      "options": [
+        {"text": "أبداً", "score": 1, "weight": 0.9},
+        {"text": "نادراً", "score": 2, "weight": 1.0},
+        {"text": "أحياناً", "score": 3, "weight": 1.1},
+        {"text": "غالباً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "en_007",
+      "category": "entertainment",
+      "text": "هل تشاهد المحتوى بسرعة مضاعفة (1.5x, 2x)؟",
+      "type": "multiple_choice",
+      "description": "العجلة في استهلاك المحتوى",
+      "options": [
+        {"text": "لا", "score": 1, "weight": 0.9},
+        {"text": "نادراً", "score": 2, "weight": 1.0},
+        {"text": "أحياناً", "score": 3, "weight": 1.1},
+        {"text": "دائماً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "en_008",
+      "category": "entertainment",
+      "text": "هل تشعر أن الترفيه الرقمي أخذ وقت الترفيه التقليدي؟",
+      "type": "multiple_choice",
+      "description": "مقارنة بالقراءة، الرياضة، الفنون، إلخ",
+      "options": [
+        {"text": "لا، ما زلت أمارس الترفيه التقليدي", "score": 1, "weight": 0.9},
+        {"text": "قليلاً", "score": 2, "weight": 1.0},
+        {"text": "كثيراً", "score": 3, "weight": 1.1},
+        {"text": "كلياً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "en_009",
+      "category": "entertainment",
+      "text": "هل تشعر بالذنب بعد قضاء وقت طويل في الترفيه الرقمي؟",
+      "type": "multiple_choice",
+      "description": "الشعور السلبي بعد الجلسات الطويلة",
+      "options": [
+        {"text": "أبداً", "score": 1, "weight": 0.9},
+        {"text": "نادراً", "score": 2, "weight": 1.0},
+        {"text": "أحياناً", "score": 3, "weight": 1.1},
+        {"text": "غالباً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "en_010",
+      "category": "entertainment",
+      "text": "هل تشاهد محتوى ترفيهي أثناء العمل أو الدراسة؟",
+      "type": "multiple_choice",
+      "description": "التسلل أثناء المهام المهمة",
+      "options": [
+        {"text": "أبداً", "score": 1, "weight": 0.9},
+        {"text": "نادراً", "score": 2, "weight": 1.0},
+        {"text": "أحياناً", "score": 3, "weight": 1.1},
+        {"text": "غالباً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "ls_001",
+      "category": "lifestyle",
+      "text": "كم مرة تمارس نشاطاً بدنياً في الأسبوع؟",
+      "type": "multiple_choice",
+      "description": "رياضة، مشي، تمارين، إلخ",
+      "options": [
+        {"text": "أكثر من 3 مرات", "score": 1, "weight": 0.9},
+        {"text": "2-3 مرات", "score": 2, "weight": 1.0},
+        {"text": "مرة واحدة", "score": 3, "weight": 1.1},
+        {"text": "نادراً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "ls_002",
+      "category": "lifestyle",
+      "text": "هل تمارس هواية غير رقمية (رياضة، موسيقى، رسم)؟",
+      "type": "multiple_choice",
+      "description": "الأنشطة التي لا تتضمن شاشات",
+      "options": [
+        {"text": "نعم، بشكل منتظم", "score": 1, "weight": 0.9},
+        {"text": "أحياناً", "score": 2, "weight": 1.0},
+        {"text": "نادراً", "score": 3, "weight": 1.1},
+        {"text": "لا", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "ls_003",
+      "category": "lifestyle",
+      "text": "هل تقضي وقتاً في الطبيعة أو الأماكن المفتوحة؟",
+      "type": "multiple_choice",
+      "description": "الابتعاد عن البيئات الحضرية المغلقة",
+      "options": [
+        {"text": "أسبوعياً", "score": 1, "weight": 0.9},
+        {"text": "شهرياً", "score": 2, "weight": 1.0},
+        {"text": "نادراً", "score": 3, "weight": 1.1},
+        {"text": "أبداً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "ls_004",
+      "category": "lifestyle",
+      "text": "هل تستخدم تطبيقات تتبع اللياقة أو الصحة؟",
+      "type": "multiple_choice",
+      "description": "مراقبة النشاط البدني رقمياً",
+      "options": [
+        {"text": "لا أستخدم", "score": 1, "weight": 0.9},
+        {"text": "جربتها", "score": 2, "weight": 1.0},
+        {"text": "أستخدمها أحياناً", "score": 3, "weight": 1.1},
+        {"text": "أستخدمها بانتظام", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "ls_005",
+      "category": "lifestyle",
+      "text": "هل تجد وقتاً للتفكير والتأمل بدون أجهزة؟",
+      "type": "multiple_choice",
+      "description": "الوقت الهادئ بدون محفزات رقمية",
+      "options": [
+        {"text": "يومياً", "score": 1, "weight": 0.8},
+        {"text": "أسبوعياً", "score": 2, "weight": 0.9},
+        {"text": "نادراً", "score": 3, "weight": 1.0},
+        {"text": "لا", "score": 4, "weight": 1.1}
+      ]
+    },
+    {
+      "id": "ls_006",
+      "category": "lifestyle",
+      "text": "هل تتناول الطعام وأنت مشتت بشاشة؟",
+      "type": "multiple_choice",
+      "description": "عدم التركيز على تناول الطعام",
+      "options": [
+        {"text": "أبداً", "score": 1, "weight": 0.9},
+        {"text": "نادراً", "score": 2, "weight": 1.0},
+        {"text": "أحياناً", "score": 3, "weight": 1.1},
+        {"text": "دائماً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "ls_007",
+      "category": "lifestyle",
+      "text": "هل تقوم بأعمال منزلية أو يدوية بدون مساعدة رقمية؟",
+      "type": "multiple_choice",
+      "description": "المهام العملية بدون استخدام التكنولوجيا",
+      "options": [
+        {"text": "نعم، غالباً", "score": 1, "weight": 0.9},
+        {"text": "أحياناً", "score": 2, "weight": 1.0},
+        {"text": "نادراً", "score": 3, "weight": 1.1},
+        {"text": "لا", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "ls_008",
+      "category": "lifestyle",
+      "text": "هل تشعر أن نمط حياتك أصبح أكثر خمولاً مع التكنولوجيا؟",
+      "type": "multiple_choice",
+      "description": "التأثير على النشاط البدني العام",
+      "options": [
+        {"text": "لا ألاحظ فرقاً", "score": 1, "weight": 0.9},
+        {"text": "قليلاً", "score": 2, "weight": 1.0},
+        {"text": "كثيراً", "score": 3, "weight": 1.1},
+        {"text": "كلياً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "ls_009",
+      "category": "lifestyle",
+      "text": "هل تخطط لأنشطة غير رقمية مع الأصدقاء أو العائلة؟",
+      "type": "multiple_choice",
+      "description": "الاجتماعات وجهًا لوجه بدون أجهزة",
+      "options": [
+        {"text": "نعم، بانتظام", "score": 1, "weight": 0.9},
+        {"text": "أحياناً", "score": 2, "weight": 1.0},
+        {"text": "نادراً", "score": 3, "weight": 1.1},
+        {"text": "لا", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "ls_010",
+      "category": "lifestyle",
+      "text": "هل تجد صعوبة في الاستمتاع باللحظات بدون توثيقها رقمياً؟",
+      "type": "multiple_choice",
+      "description": "الحاجة إلى التقاط الصور أو المشاركة",
+      "options": [
+        {"text": "لا", "score": 1, "weight": 0.9},
+        {"text": "قليلاً", "score": 2, "weight": 1.0},
+        {"text": "كثيراً", "score": 3, "weight": 1.1},
+        {"text": "دائماً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "pr_001",
+      "category": "productivity",
+      "text": "هل تضع أهدافاً واضحة وتتابع تقدمك نحو تحقيقها؟",
+      "type": "multiple_choice",
+      "description": "التخطيط والمتابعة المنتظمة",
+      "options": [
+        {"text": "نعم، بدقة", "score": 1, "weight": 0.9},
+        {"text": "أحياناً", "score": 2, "weight": 1.0},
+        {"text": "نادراً", "score": 3, "weight": 1.1},
+        {"text": "لا", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "pr_002",
+      "category": "productivity",
+      "text": "هل تؤجل المهام المهمة لصفح الترفيه الرقمي؟",
+      "type": "multiple_choice",
+      "description": "المماطلة الرقمية",
+      "options": [
+        {"text": "نادراً", "score": 1, "weight": 1.0},
+        {"text": "أحياناً", "score": 2, "weight": 1.1},
+        {"text": "غالباً", "score": 3, "weight": 1.2},
+        {"text": "دائماً", "score": 4, "weight": 1.3}
+      ]
+    },
+    {
+      "id": "pr_003",
+      "category": "productivity",
+      "text": "هل تستخدم أدوات إنتاجية رقمية (تطبيقات To-Do، تقويم، إلخ)؟",
+      "type": "multiple_choice",
+      "description": "الاستعانة بالتكنولوجيا لتحسين الإنتاجية",
+      "options": [
+        {"text": "نعم، بفعالية", "score": 1, "weight": 0.9},
+        {"text": "أستخدمها لكن ليس بفعالية", "score": 2, "weight": 1.0},
+        {"text": "نادراً", "score": 3, "weight": 1.1},
+        {"text": "لا", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "pr_004",
+      "category": "productivity",
+      "text": "هل تشعر أن التكنولوجيا تزيد إنتاجيتك أم تقللها؟",
+      "type": "multiple_choice",
+      "description": "التأثير الإجمالي على الإنتاجية",
+      "options": [
+        {"text": "تزيدها بشدة", "score": 1, "weight": 0.8},
+        {"text": "تزيدها مع بعض التشتت", "score": 2, "weight": 1.0},
+        {"text": "تقللها", "score": 3, "weight": 1.1},
+        {"text": "تقللها بشدة", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "pr_005",
+      "category": "productivity",
+      "text": "هل تنهي مهامك في الوقت المحدد؟",
+      "type": "multiple_choice",
+      "description": "الالتزام بالمواعيد النهائية",
+      "options": [
+        {"text": "دائماً", "score": 1, "weight": 0.9},
+        {"text": "غالباً", "score": 2, "weight": 1.0},
+        {"text": "أحياناً", "score": 3, "weight": 1.1},
+        {"text": "نادراً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "pr_006",
+      "category": "productivity",
+      "text": "هل تشعر بالإنجاز في نهاية اليوم؟",
+      "type": "multiple_choice",
+      "description": "الرضا عن الإنتاجية اليومية",
+      "options": [
+        {"text": "دائماً", "score": 1, "weight": 0.9},
+        {"text": "غالباً", "score": 2, "weight": 1.0},
+        {"text": "أحياناً", "score": 3, "weight": 1.1},
+        {"text": "نادراً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "pr_007",
+      "category": "productivity",
+      "text": "هل تخصص وقتاً للتخطيط طويل المدى؟",
+      "type": "multiple_choice",
+      "description": "التفكير في المستقبل والأهداف البعيدة",
+      "options": [
+        {"text": "نعم، أسبوعياً", "score": 1, "weight": 0.9},
+        {"text": "شهرياً", "score": 2, "weight": 1.0},
+        {"text": "نادراً", "score": 3, "weight": 1.1},
+        {"text": "لا", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "pr_008",
+      "category": "productivity",
+      "text": "هل تقيس تقدمك بأدوات رقمية؟",
+      "type": "multiple_choice",
+      "description": "التتبع الكمي للإنجازات",
+      "options": [
+        {"text": "نعم، بدقة", "score": 1, "weight": 0.9},
+        {"text": "أحياناً", "score": 2, "weight": 1.0},
+        {"text": "نادراً", "score": 3, "weight": 1.1},
+        {"text": "لا", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "pr_009",
+      "category": "productivity",
+      "text": "هل تشعر أنك مشغول ولكن غير منتج؟",
+      "type": "multiple_choice",
+      "description": "الانشغال بدون إنجاز",
+      "options": [
+        {"text": "نادراً", "score": 1, "weight": 0.9},
+        {"text": "أحياناً", "score": 2, "weight": 1.0},
+        {"text": "غالباً", "score": 3, "weight": 1.1},
+        {"text": "دائماً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "pr_010",
+      "category": "productivity",
+      "text": "هل تخصص وقتاً للتفكير الإبداعي بدون أجهزة؟",
+      "type": "multiple_choice",
+      "description": "التفكير خارج الصندوق بدون مؤثرات رقمية",
+      "options": [
+        {"text": "نعم، بانتظام", "score": 1, "weight": 0.9},
+        {"text": "أحياناً", "score": 2, "weight": 1.0},
+        {"text": "نادراً", "score": 3, "weight": 1.1},
+        {"text": "لا", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "db_001",
+      "category": "digital_behavior",
+      "text": "هل تشعر بالرغبة في تفقد هاتفك حتى عندما لا يكون هناك سبب محدد؟",
+      "type": "multiple_choice",
+      "description": "الدافع التلقائي للتفاعل مع الجهاز",
+      "options": [
+        {"text": "نادراً", "score": 1, "weight": 1.0},
+        {"text": "أحياناً", "score": 2, "weight": 1.1},
+        {"text": "غالباً", "score": 3, "weight": 1.2},
+        {"text": "دائماً", "score": 4, "weight": 1.3}
+      ]
+    },
+    {
+      "id": "db_002",
+      "category": "digital_behavior",
+      "text": "هل تستخدم أكثر من جهاز رقمي في نفس الوقت (هاتف + لابتوب + تابلت)؟",
+      "type": "multiple_choice",
+      "description": "التعددية في استخدام الأجهزة",
+      "options": [
+        {"text": "نادراً", "score": 1, "weight": 0.9},
+        {"text": "أحياناً", "score": 2, "weight": 1.0},
+        {"text": "غالباً", "score": 3, "weight": 1.1},
+        {"text": "دائماً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "db_003",
+      "category": "digital_behavior",
+      "text": "هل تشعر بالقلق إذا نسيت هاتفك في المنزل؟",
+      "type": "multiple_choice",
+      "description": "الاعتماد النفسي على الجهاز",
+      "options": [
+        {"text": "لا", "score": 1, "weight": 0.9},
+        {"text": "قليلاً", "score": 2, "weight": 1.0},
+        {"text": "نعم، بشكل ملحوظ", "score": 3, "weight": 1.1},
+        {"text": "نعم، بشكل كبير", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "db_004",
+      "category": "digital_behavior",
+      "text": "هل تستخدم التكنولوجيا في جميع جوانب حياتك؟",
+      "type": "multiple_choice",
+      "description": "الانتشار الرقمي الشامل",
+      "options": [
+        {"text": "لا، أحافظ على جوانب بدون تكنولوجيا", "score": 1, "weight": 0.9},
+        {"text": "معظم الجوانب", "score": 2, "weight": 1.0},
+        {"text": "جميع الجوانب تقريباً", "score": 3, "weight": 1.1},
+        {"text": "جميع الجوانب", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "db_005",
+      "category": "digital_behavior",
+      "text": "هل تلاحظ تغيراً في سلوكك مع زيادة الاستخدام الرقمي؟",
+      "type": "multiple_choice",
+      "description": "الوعي بالتغيرات السلوكية",
+      "options": [
+        {"text": "لا ألاحظ تغييرات", "score": 1, "weight": 0.9},
+        {"text": "تغييرات طفيفة", "score": 2, "weight": 1.0},
+        {"text": "تغييرات ملحوظة", "score": 3, "weight": 1.1},
+        {"text": "تغييرات كبيرة", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "db_006",
+      "category": "digital_behavior",
+      "text": "هل تجد صعوبة في التوقف عن التمرير (Doomscrolling)؟",
+      "type": "multiple_choice",
+      "description": "الاستمرار في التصفح بدون هدف واضح",
+      "options": [
+        {"text": "نادراً", "score": 1, "weight": 1.0},
+        {"text": "أحياناً", "score": 2, "weight": 1.1},
+        {"text": "غالباً", "score": 3, "weight": 1.2},
+        {"text": "دائماً", "score": 4, "weight": 1.3}
+      ]
+    },
+    {
+      "id": "db_007",
+      "category": "digital_behavior",
+      "text": "هل تشتري منتجات أو خدمات بناءً على الإعلانات الرقمية؟",
+      "type": "multiple_choice",
+      "description": "التأثير التجاري للسلوك الرقمي",
+      "options": [
+        {"text": "نادراً", "score": 1, "weight": 0.9},
+        {"text": "أحياناً", "score": 2, "weight": 1.0},
+        {"text": "غالباً", "score": 3, "weight": 1.1},
+        {"text": "دائماً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "db_008",
+      "category": "digital_behavior",
+      "text": "هل تستخدم خاصية البحث بدلاً من التذكر؟",
+      "type": "multiple_choice",
+      "description": "الاعتماد على البحث السريع بدلاً من الذاكرة",
+      "options": [
+        {"text": "نادراً", "score": 1, "weight": 0.9},
+        {"text": "أحياناً", "score": 2, "weight": 1.0},
+        {"text": "غالباً", "score": 3, "weight": 1.1},
+        {"text": "دائماً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "db_009",
+      "category": "digital_behavior",
+      "text": "هل تشعر أن هويتك الرقمية تختلف عن هويتك الحقيقية؟",
+      "type": "multiple_choice",
+      "description": "التناقض بين الذات الحقيقية والرقمية",
+      "options": [
+        {"text": "لا، هي نفسها", "score": 1, "weight": 0.9},
+        {"text": "قليلاً", "score": 2, "weight": 1.0},
+        {"text": "كثيراً", "score": 3, "weight": 1.1},
+        {"text": "كلياً", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "db_010",
+      "category": "digital_behavior",
+      "text": "هل تحاول تقليل استخدامك الرقمي لكنك تفشل؟",
+      "type": "multiple_choice",
+      "description": "محاولات التحكم غير الناجحة",
+      "options": [
+        {"text": "لا أحاول تقليله", "score": 1, "weight": 0.9},
+        {"text": "نجحت في تقليله", "score": 1, "weight": 0.8},
+        {"text": "أحاول لكن أحياناً أفشل", "score": 3, "weight": 1.1},
+        {"text": "أحاول باستمرار وأفشل", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "db_011",
+      "category": "digital_behavior",
+      "text": "هل تشعر أن العالم الرقمي أكثر واقعية من العالم الحقيقي؟",
+      "type": "multiple_choice",
+      "description": "الأهمية النسبية للعوالم",
+      "options": [
+        {"text": "لا، الواقع أهم", "score": 1, "weight": 0.9},
+        {"text": "متساويان", "score": 2, "weight": 1.0},
+        {"text": "الرقمي أهم قليلاً", "score": 3, "weight": 1.1},
+        {"text": "الرقمي أهم بكثير", "score": 4, "weight": 1.2}
+      ]
+    },
+    {
+      "id": "db_012",
+      "category": "digital_behavior",
+      "text": "هل تشعر بالرضا عن علاقتك مع التكنولوجيا؟",
+      "type": "multiple_choice",
+      "description": "التقييم الذاتي للعلاقة الرقمية",
+      "options": [
+        {"text": "نعم، راضٍ تماماً", "score": 1, "weight": 0.8},
+        {"text": "راضٍ إلى حد ما", "score": 2, "weight": 0.9},
+        {"text": "غير راضٍ", "score": 3, "weight": 1.0},
+        {"text": "غير راضٍ تماماً", "score": 4, "weight": 1.1}
+      ]
+    }
+  ],
+  "metadata": {
+    "total_questions": 100,
+    "version": "1.0.0",
+    "created_date": "2023-10-15",
+    "author": "محمود تاش",
+    "description": "بنك أسئلة فحص تدهور الدماغ الرقمي - 100 سؤال عبر 8 فئات"
+  }
+}

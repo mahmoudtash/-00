@@ -1,0 +1,98 @@
+{
+  "categories": [
+    {
+      "id": "social_media",
+      "name": "استخدام وسائل التواصل الاجتماعي",
+      "description": "تحليل عادات استخدام المنصات الاجتماعية وتأثيرها على الصحة العقلية",
+      "weight": 1.2,
+      "icon": "fas fa-hashtag",
+      "color": "#FF00C8"
+    },
+    {
+      "id": "focus",
+      "name": "التركيز والانتباه",
+      "description": "قياس القدرة على الحفاظ على التركيز ومقاومة التشتت الرقمي",
+      "weight": 1.1,
+      "icon": "fas fa-bullseye",
+      "color": "#00F3FF"
+    },
+    {
+      "id": "sleep",
+      "name": "جودة النوم",
+      "description": "تقييم تأثير العادات الرقمية على أنماط وجودة النوم",
+      "weight": 1.0,
+      "icon": "fas fa-moon",
+      "color": "#9D00FF"
+    },
+    {
+      "id": "learning",
+      "name": "التعلم والتطوير الذاتي",
+      "description": "تحليل عادات التعلم والاستفادة من المحتوى الرقمي المفيد",
+      "weight": 1.0,
+      "icon": "fas fa-graduation-cap",
+      "color": "#00FF9D"
+    },
+    {
+      "id": "entertainment",
+      "name": "استهلاك الترفيه",
+      "description": "تقييم كم ونوع المحتوى الترفيهي المستهلك رقمياً",
+      "weight": 0.9,
+      "icon": "fas fa-film",
+      "color": "#FFCC00"
+    },
+    {
+      "id": "lifestyle",
+      "name": "نمط الحياة والنشاط البدني",
+      "description": "قياس التوازن بين الأنشطة الرقمية والنشاط البدني",
+      "weight": 0.9,
+      "icon": "fas fa-running",
+      "color": "#FF6600"
+    },
+    {
+      "id": "productivity",
+      "name": "الإنتاجية وتتبع الأهداف",
+      "description": "تقييم تأثير التكنولوجيا على الإنتاجية وتحقيق الأهداف",
+      "weight": 1.1,
+      "icon": "fas fa-chart-line",
+      "color": "#3366FF"
+    },
+    {
+      "id": "digital_behavior",
+      "name": "أنماط السلوك الرقمي",
+      "description": "تحليل العادات والسلوكيات الرقمية اليومية",
+      "weight": 1.0,
+      "icon": "fas fa-brain-circuit",
+      "color": "#CC33FF"
+    }
+  ],
+  "result_categories": [
+    {
+      "range": [0, 25],
+      "name": "عقل سليم",
+      "description": "دماغك في حالة ممتازة مع توازن جيد بين العالم الرقمي والواقعي",
+      "color": "#00FF9D",
+      "icon": "fas fa-heart"
+    },
+    {
+      "range": [26, 50],
+      "name": "إرهاق رقمي خفيف",
+      "description": "بعض التأثيرات الرقمية تبدأ بالظهور ولكن يمكن التحكم بها",
+      "color": "#FFCC00",
+      "icon": "fas fa-exclamation-triangle"
+    },
+    {
+      "range": [51, 75],
+      "name": "تدهور دماغي متوسط",
+      "description": "تأثيرات رقمية واضحة تحتاج إلى تدخل ومراجعة العادات",
+      "color": "#FF6600",
+      "icon": "fas fa-radiation"
+    },
+    {
+      "range": [76, 100],
+      "name": "تدهور دماغي شديد",
+      "description": "تأثيرات رقمية كبيرة تتطلب تغييرات جذرية في نمط الحياة",
+      "color": "#FF0066",
+      "icon": "fas fa-skull-crossbones"
+    }
+  ]
+}

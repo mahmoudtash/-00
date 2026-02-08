@@ -1,0 +1,259 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فحص تدهور الدماغ - Brain Rot Percentage</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Brain Scanning Intro Animation -->
+    <div class="scanning-intro" id="scanningIntro">
+        <div class="scanning-container">
+            <div class="brain-icon">
+                <div class="brain-lobe left"></div>
+                <div class="brain-lobe right"></div>
+                <div class="brain-connector"></div>
+                <div class="scan-line"></div>
+            </div>
+            <div class="scanning-text">
+                <h1 class="scan-title">جاري تحميل نظام الفحص العصبي</h1>
+                <p class="scan-subtitle">جاري تحليل أنماط التفكير والسلوك الرقمي...</p>
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="loading-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container" id="mainContainer">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>نظام فحص تدهور الدماغ</h1>
+                    <p>Brain Rot Percentage Scanner</p>
+                </div>
+            </div>
+            <div class="header-info">
+                <div class="info-card">
+                    <i class="fas fa-question-circle"></i>
+                    <span>١٠ أسئلة ذكية</span>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-bolt"></i>
+                    <span>نتائج فورية</span>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-sync-alt"></i>
+                    <span>أسئلة متجددة</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Intro Screen -->
+            <section class="intro-screen active" id="introScreen">
+                <div class="intro-content">
+                    <div class="intro-header">
+                        <h2 class="intro-title">مرحباً بك في <span class="highlight">نظام الفحص العصبي المتقدم</span></h2>
+                        <p class="intro-subtitle">اكتشف مستوى تأثر دماغك بالعادات الرقمية الحديثة من خلال تحليل نفسي وسلوكي دقيق</p>
+                    </div>
+                    
+                    <div class="intro-features">
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-brain-circuit"></i>
+                            </div>
+                            <h3>فحص علمي متقدم</h3>
+                            <p>نظام تحليل يعتمد على أسس علم النفس الرقمي والسلوك البشري</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-random"></i>
+                            </div>
+                            <h3>أسئلة ذكية متجددة</h3>
+                            <p>مجموعة من ١٠٠ سؤال ذكي مع اختيار عشوائي متوازن لكل محاولة</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-chart-network"></i>
+                            </div>
+                            <h3>تحليل مفصل</h3>
+                            <p>نتائج مفصلة مع نصائح مخصصة لتحسين صحة دماغك الرقمية</p>
+                        </div>
+                    </div>
+                    
+                    <div class="test-info">
+                        <div class="info-box">
+                            <h4><i class="fas fa-info-circle"></i> كيف يعمل الفحص:</h4>
+                            <ol>
+                                <li>سوف يجيب النظام باختيار <strong>١٠ أسئلة عشوائية</strong> من بنك الأسئلة</li>
+                                <li>كل سؤال له خيارات متعددة - اختر الإجابة الأقرب لسلوكك</li>
+                                <li>النظام يحسب النتيجة بناءً على أوزان علمية محددة</li>
+                                <li>ستحصل على تحليل مفصل مع نصائح مخصصة</li>
+                            </ol>
+                        </div>
+                    </div>
+                    
+                    <button class="btn-start" id="startTest">
+                        <span>بدء الفحص العصبي</span>
+                        <i class="fas fa-play"></i>
+                    </button>
+                    
+                    <div class="disclaimer">
+                        <p><i class="fas fa-exclamation-triangle"></i> هذا الفحص لأغراض ترفيهية وتعليمية وليس تشخيصاً طبياً. النتائج تعكس أنماط سلوكية وليست حالات مرضية.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Test Screen -->
+            <section class="test-screen" id="testScreen">
+                <div class="test-header">
+                    <div class="test-progress">
+                        <div class="progress-indicator">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                        <div class="progress-text">
+                            <span id="currentQuestion">1</span> / <span id="totalQuestions">10</span>
+                        </div>
+                    </div>
+                    <div class="test-timer">
+                        <i class="fas fa-clock"></i>
+                        <span id="timer">02:30</span>
+                    </div>
+                    <button class="btn-restart" id="restartTest">
+                        <i class="fas fa-redo"></i>
+                        إعادة البدء
+                    </button>
+                </div>
+                
+                <div class="question-container" id="questionContainer">
+                    <!-- Questions will be dynamically inserted here -->
+                </div>
+                
+                <div class="test-navigation">
+                    <button class="btn-nav btn-prev" id="prevQuestion">
+                        <i class="fas fa-arrow-right"></i>
+                        السؤال السابق
+                    </button>
+                    <div class="encouragement" id="encouragement">
+                        <i class="fas fa-comment-alt"></i>
+                        <span>استمر، أنت تقوم بعمل رائع!</span>
+                    </div>
+                    <button class="btn-nav btn-next" id="nextQuestion">
+                        السؤال التالي
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                    <button class="btn-submit" id="submitTest">
+                        <i class="fas fa-paper-plane"></i>
+                        عرض النتائج
+                    </button>
+                </div>
+            </section>
+
+            <!-- Results Screen -->
+            <section class="results-screen" id="resultsScreen">
+                <div class="results-header">
+                    <h2 class="results-title">نتائج فحص تدهور الدماغ</h2>
+                    <p class="results-subtitle">تحليل مفصل لأنماطك السلوكية والرقمية</p>
+                </div>
+                
+                <div class="results-content">
+                    <div class="result-main">
+                        <div class="percentage-display">
+                            <div class="circular-progress" id="circularProgress">
+                                <div class="progress-ring">
+                                    <svg width="220" height="220">
+                                        <circle class="progress-ring-circle" stroke="#00f3ff" stroke-width="12" fill="transparent" r="100" cx="110" cy="110" />
+                                    </svg>
+                                </div>
+                                <div class="percentage-value" id="percentageValue">0%</div>
+                            </div>
+                            <div class="percentage-label">
+                                <h3>نسبة تدهور الدماغ</h3>
+                                <p id="resultCategory">جاري التحليل...</p>
+                            </div>
+                        </div>
+                        
+                        <div class="result-description" id="resultDescription">
+                            <p>جاري تحليل النتائج...</p>
+                        </div>
+                    </div>
+                    
+                    <div class="result-breakdown">
+                        <h3><i class="fas fa-chart-pie"></i> تحليل الفئات</h3>
+                        <div class="breakdown-grid" id="breakdownGrid">
+                            <!-- Category breakdown will be inserted here -->
+                        </div>
+                    </div>
+                    
+                    <div class="improvement-suggestions">
+                        <h3><i class="fas fa-lightbulb"></i> نصائح تحسين مخصصة</h3>
+                        <div class="suggestions-list" id="suggestionsList">
+                            <!-- Suggestions will be inserted here -->
+                        </div>
+                    </div>
+                    
+                    <div class="result-actions">
+                        <button class="btn-action" id="shareResults">
+                            <i class="fas fa-share-alt"></i>
+                            مشاركة النتائج
+                        </button>
+                        <button class="btn-action" id="retakeTest">
+                            <i class="fas fa-sync-alt"></i>
+                            إعادة الفحص
+                        </button>
+                        <button class="btn-action" id="viewDetails">
+                            <i class="fas fa-chart-line"></i>
+                            تفاصيل إضافية
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="developer-credit">
+                    <p>تم التطوير بواسطة <span class="developer-name">محمود طاش</span></p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-info">
+                    <p>هذا المشروع هو نظام محاكاة للفحص العصبي الرقمي. النتائج لأغراض توعوية وتثقيفية.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Particles Background -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Audio Elements -->
+    <audio id="clickSound" src="https://assets.mixkit.co/sfx/preview/mixkit-select-click-1109.mp3"></audio>
+    <audio id="scanSound" src="https://assets.mixkit.co/sfx/preview/mixkit-sci-fi-scanner-905.mp3"></audio>
+    <audio id="completeSound" src="https://assets.mixkit.co/sfx/preview/mixkit-achievement-bell-600.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
